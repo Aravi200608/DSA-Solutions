@@ -1,0 +1,15 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char str[100];
+    printf("Enter a string: ");
+    fgets(str, sizeof(str), stdin); // input string with spaces
+
+    int length = 0;
+    while(str[length] != '\0' && str[length] != '\n')
+        length++;
+
+    printf("Length of string = %d", length);
+    return 0;
+}
